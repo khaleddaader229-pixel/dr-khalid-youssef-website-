@@ -38,6 +38,8 @@
       title: "المكتبة الطبية",
       pages: [
         ["المعلومات الطبية", "medical-info.html"],
+        ["أمراض العظام والمفاصل", "diseases.html"],
+        ["English", "index-en.html"],
         ["آلام الركبة", "knee-pain.html"],
         ["خشونة الركبة", "knee-osteoarthritis.html"],
         ["ارتشاح الركبة", "knee-effusion.html"],
