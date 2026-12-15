@@ -53,6 +53,24 @@
       ]
     },
     {
+      title: "أمراض العظام والمفاصل",
+      pages: [
+        ["كل أمراض العظام والمفاصل", "diseases.html"],
+        ["انحشار الكتف والتهاب أوتار الكتف", "shoulder-impingement.html"],
+        ["الكتف المتجمد", "frozen-shoulder.html"],
+        ["خشونة مفصل الورك", "hip-osteoarthritis.html"],
+        ["آلام أسفل الظهر والانزلاق الغضروفي", "back-pain-disc.html"],
+        ["آلام الرقبة وخشونة الفقرات", "neck-pain.html"],
+        ["مرفق التنس", "tennis-elbow.html"],
+        ["مرفق الجولف", "golfers-elbow.html"],
+        ["متلازمة النفق الرسغي", "carpal-tunnel.html"],
+        ["التواء الكاحل", "ankle-sprain.html"],
+        ["التهاب اللفافة الأخمصية", "plantar-fasciitis.html"],
+        ["هشاشة العظام", "osteoporosis.html"],
+        ["انحراف إبهام القدم", "hallux-valgus.html"]
+      ]
+    },
+    {
       title: "التأهيل والتمارين",
       pages: [
         ["التمارين العلاجية", "exercises.html"]
