@@ -64,6 +64,7 @@
         ["مرفق التنس", "tennis-elbow.html"],
         ["مرفق الجولف", "golfers-elbow.html"],
         ["متلازمة النفق الرسغي", "carpal-tunnel.html"],
+        ["قطع أوتار القابضة لليد", "flexor-tendon.html"],
         ["التواء الكاحل", "ankle-sprain.html"],
         ["التهاب اللفافة الأخمصية", "plantar-fasciitis.html"],
         ["هشاشة العظام", "osteoporosis.html"],
