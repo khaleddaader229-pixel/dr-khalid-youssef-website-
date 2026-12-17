@@ -108,9 +108,22 @@
       ["Ankle Sprain", "ankle-sprain-en.html"],
       ["Plantar Fasciitis", "plantar-fasciitis-en.html"],
       ["Osteoporosis", "osteoporosis-en.html"],
-      ["Hallux Valgus (Bunion)", "hallux-valgus-en.html"]
+      ["Hallux Valgus (Bunion)", "hallux-valgus-en.html"],
+      ["ACL Tear", "acl-tear-en.html"],
+      ["Meniscus Tear", "meniscus-tear-en.html"],
+      ["Knee Pain", "knee-pain-en.html"],
+      ["Knee Swelling & Effusion", "knee-effusion-en.html"],
+      ["Knee Ligament Injuries", "knee-ligament-injuries-en.html"],
+      ["Patellar Tendinitis", "knee-tendinitis-en.html"],
+      ["Front Knee Pain", "patellofemoral-pain-en.html"],
+      ["Patella Fracture", "patella-fracture-en.html"],
+      ["Knee Replacement", "knee-replacement-en.html"],
+      ["Arthroscopy", "arthroscopy-en.html"],
+      ["Bone & Fracture Surgery", "bones-surgery-en.html"],
+      ["Joint Surgery", "joints-surgery-en.html"],
+      ["Sports Injuries", "sports-injuries-en.html"]
     ]},
-    { title: "Rehabilitation", pages: [["Therapeutic Exercises", "exercises.html"]] },
+    { title: "Rehabilitation", pages: [["Therapeutic Exercises", "exercises-en.html"], ["Experience", "experience-en.html"], ["Certificates", "certificates-en.html"], ["Medical Information", "medical-info-en.html"], ["Rate Us", "rating-en.html"], ["Privacy", "privacy-en.html"]] },
     { title: "Language", pages: [["العربية", "index.html"]] }
   ];
 
