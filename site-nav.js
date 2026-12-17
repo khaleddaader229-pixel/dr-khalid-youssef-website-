@@ -98,6 +98,7 @@
       ["Shoulder Impingement", "shoulder-impingement-en.html"],
       ["Frozen Shoulder", "frozen-shoulder-en.html"],
       ["Hip Osteoarthritis", "hip-osteoarthritis-en.html"],
+      ["Knee Osteoarthritis", "knee-osteoarthritis-en.html"],
       ["Low Back Pain & Disc", "back-pain-disc-en.html"],
       ["Neck Pain", "neck-pain-en.html"],
       ["Tennis Elbow", "tennis-elbow-en.html"],
