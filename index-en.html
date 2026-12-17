@@ -2522,6 +2522,21 @@
             }
 
 
+
+            /* Send lead to n8n (email notification); WhatsApp below stays as fallback */
+            fetch("https://nexora-intelligance.app.n8n.cloud/webhook/lead-capture", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                keepalive: true,
+                body: JSON.stringify({
+                    name: name,
+                    email: email,
+                    phone: phone,
+                    message: service + " - " + message,
+                    source: "drkhalidyoussef.com booking form (English)"
+                })
+            }).catch(function() {});
+
             const whatsappMessage =
                 "Book an appointment with Dr. Khalid Hassan Mohamed El-Sayed Youssef\n\n" +
                 "Name: " + name + "\n" +

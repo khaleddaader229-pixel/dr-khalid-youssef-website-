@@ -2584,6 +2584,21 @@
             }
 
 
+
+            /* Send lead to n8n (email notification); WhatsApp below stays as fallback */
+            fetch("https://nexora-intelligance.app.n8n.cloud/webhook/lead-capture", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                keepalive: true,
+                body: JSON.stringify({
+                    name: name,
+                    email: email,
+                    phone: phone,
+                    message: service + " - " + message,
+                    source: "drkhalidyoussef.com booking form (Arabic)"
+                })
+            }).catch(function() {});
+
             const whatsappMessage =
                 "حجز موعد مع د. خالد حسن السعيد يوسف\n\n" +
                 "الاسم: " + name + "\n" +
