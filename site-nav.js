@@ -11,7 +11,7 @@
   // Prevent duplicate menu creation
   if (document.getElementById("dk-site-menu")) return;
 
-  const groups = [
+  const groupsAr = [
     {
       title: "الرئيسية",
       pages: [
@@ -85,6 +85,35 @@
       ]
     }
   ];
+
+
+  const isEnglish =
+    (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0 ||
+    /-en\.html$/.test(window.location.pathname);
+
+  const groupsEn = [
+    { title: "Home", pages: [["Home", "index-en.html"]] },
+    { title: "Bone & Joint Conditions", pages: [
+      ["All Bone & Joint Conditions", "diseases-en.html"],
+      ["Shoulder Impingement", "shoulder-impingement-en.html"],
+      ["Frozen Shoulder", "frozen-shoulder-en.html"],
+      ["Hip Osteoarthritis", "hip-osteoarthritis-en.html"],
+      ["Low Back Pain & Disc", "back-pain-disc-en.html"],
+      ["Neck Pain", "neck-pain-en.html"],
+      ["Tennis Elbow", "tennis-elbow-en.html"],
+      ["Golfer's Elbow", "golfers-elbow-en.html"],
+      ["Carpal Tunnel Syndrome", "carpal-tunnel-en.html"],
+      ["Flexor Tendon Injuries", "flexor-tendon-en.html"],
+      ["Ankle Sprain", "ankle-sprain-en.html"],
+      ["Plantar Fasciitis", "plantar-fasciitis-en.html"],
+      ["Osteoporosis", "osteoporosis-en.html"],
+      ["Hallux Valgus (Bunion)", "hallux-valgus-en.html"]
+    ]},
+    { title: "Rehabilitation", pages: [["Therapeutic Exercises", "exercises.html"]] },
+    { title: "Language", pages: [["العربية", "index.html"]] }
+  ];
+
+  const groups = isEnglish ? groupsEn : groupsAr;
 
   // Shared menu styling
   const style = document.createElement("style");
@@ -262,12 +291,17 @@
   `;
 
   document.head.appendChild(style);
+  if (isEnglish) {
+    const enStyle = document.createElement("style");
+    enStyle.textContent = "#dk-site-menu{direction:ltr;text-align:left}.dk-menu-link.dk-active{border-right:none;border-left:3px solid #176b70}";
+    document.head.appendChild(enStyle);
+  }
 
   // Create menu button
   const button = document.createElement("button");
   button.id = "dk-menu-button";
   button.type = "button";
-  button.setAttribute("aria-label", "فتح قائمة الموقع");
+  button.setAttribute("aria-label", isEnglish ? "Open site menu" : "فتح قائمة الموقع");
   button.setAttribute("aria-expanded", "false");
   button.setAttribute("aria-controls", "dk-site-menu");
 
@@ -286,12 +320,19 @@
   // Create menu panel
   const menu = document.createElement("aside");
   menu.id = "dk-site-menu";
-  menu.setAttribute("aria-label", "قائمة التنقل الرئيسية");
+  menu.setAttribute("aria-label", isEnglish ? "Main navigation menu" : "قائمة التنقل الرئيسية");
 
   const header = document.createElement("div");
   header.id = "dk-menu-header";
 
-  header.innerHTML = `
+  header.innerHTML = isEnglish ? `
+    <div>
+      <strong>Dr. Khalid Youssef</strong>
+      <small>Orthopedic &amp; Joint Surgery</small>
+    </div>
+    <button id="dk-menu-close" type="button"
+            aria-label="Close menu">×</button>
+  ` : `
     <div>
       <strong>د. خالد حسن السعيد يوسف</strong>
       <small>جراحة العظام والمفاصل</small>
@@ -302,7 +343,7 @@
 
   const content = document.createElement("nav");
   content.id = "dk-menu-content";
-  content.setAttribute("aria-label", "صفحات الموقع");
+  content.setAttribute("aria-label", isEnglish ? "Site pages" : "صفحات الموقع");
 
   const currentFile =
     window.location.pathname.split("/").pop() || "index.html";
