@@ -29,6 +29,7 @@
       title: "الخدمات الطبية",
       pages: [
         ["جراحة العظام والكسور", "bones-surgery.html"],
+        ["فصل الكسور: أنواعها وعلاجها", "fractures.html"],
         ["جراحة المفاصل", "joints-surgery.html"],
         ["مناظير الركبة والكتف", "arthroscopy.html"],
         ["إصابات الملاعب", "sports-injuries.html"]
@@ -120,6 +121,7 @@
       ["Knee Replacement", "knee-replacement-en.html"],
       ["Arthroscopy", "arthroscopy-en.html"],
       ["Bone & Fracture Surgery", "bones-surgery-en.html"],
+      ["Fractures Chapter", "fractures-en.html"],
       ["Joint Surgery", "joints-surgery-en.html"],
       ["Sports Injuries", "sports-injuries-en.html"]
     ]},
