@@ -15,7 +15,7 @@
     {
       title: "الرئيسية",
       pages: [
-        ["الرئيسية", "index.html", "house"]
+        ["الرئيسية", "./", "house"]
       ]
     },
     {
@@ -82,7 +82,7 @@
       title: "التواصل والتقييم",
       pages: [
         ["تقييم الطبيب", "rating.html"],
-        ["التواصل والحجز", "index.html#contact"]
+        ["التواصل والحجز", "./#contact"]
       ]
     }
   ];
@@ -126,7 +126,7 @@
       ["Sports Injuries", "sports-injuries-en.html"]
     ]},
     { title: "Rehabilitation", pages: [["Therapeutic Exercises", "exercises-en.html"], ["Experience", "experience-en.html"], ["Certificates", "certificates-en.html"], ["Medical Information", "medical-info-en.html"], ["Rate Us", "rating-en.html"], ["Privacy", "privacy-en.html"]] },
-    { title: "Language", pages: [["العربية", "index.html"]] }
+    { title: "Language", pages: [["العربية", "./"]] }
   ];
 
   const groups = isEnglish ? groupsEn : groupsAr;
