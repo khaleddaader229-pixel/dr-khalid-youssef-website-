@@ -458,7 +458,7 @@
   };
   const dkSearchStyle = document.createElement("style");
   dkSearchStyle.textContent = `
-    #dk-search-button{position:fixed;top:18px;left:80px;z-index:10002;width:52px;height:52px;border:1px solid #dce5e8;border-radius:14px;background:#fff;color:#145d63;box-shadow:0 4px 18px rgba(0,0,0,.13);display:flex;align-items:center;justify-content:center;cursor:pointer}
+    #dk-search-button{position:fixed;top:18px;left:80px;z-index:10006;width:auto;height:52px;padding:0 16px;gap:8px;font-size:16px;font-weight:700;font-family:"Segoe UI",Tahoma,Arial,sans-serif;border:1px solid #dce5e8;border-radius:14px;background:#fff;color:#145d63;box-shadow:0 4px 18px rgba(0,0,0,.13);display:flex;align-items:center;justify-content:center;cursor:pointer}
     #dk-search-button svg{width:25px;height:25px}
     #dk-search-panel{position:fixed;top:80px;left:18px;z-index:10005;width:min(430px,calc(100vw - 36px));background:#fff;border:1px solid #dce5e8;border-radius:16px;box-shadow:0 14px 42px rgba(0,0,0,.20);padding:14px;display:none;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
     #dk-search-panel.dk-open{display:block}
@@ -470,7 +470,7 @@
     .dk-search-result strong{display:block;color:#0f555a;font-size:15px;line-height:1.6}
     .dk-search-result span{display:block;color:#5b6b70;font-size:13px;line-height:1.6;margin-top:2px}
     .dk-search-empty{padding:14px 10px;color:#5b6b70;font-size:14px;line-height:1.7}
-    @media(max-width:600px){#dk-search-button{top:12px;left:66px;width:46px;height:46px;border-radius:12px}#dk-search-panel{top:66px;left:12px;width:calc(100vw - 24px)}}
+    @media(max-width:600px){#dk-search-button{top:12px;left:66px;width:auto;height:46px;padding:0 12px;border-radius:12px;font-size:15px}#dk-search-panel{top:66px;left:12px;width:calc(100vw - 24px)}}
   `;
   document.head.appendChild(dkSearchStyle);
 
@@ -523,7 +523,7 @@
   dkSearchButton.id = "dk-search-button"; dkSearchButton.type = "button";
   dkSearchButton.setAttribute("aria-label", isEnglish ? "Search the site" : "ابحث في الموقع");
   dkSearchButton.setAttribute("aria-expanded", "false");
-  dkSearchButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>';
+  dkSearchButton.innerHTML = '<span>' + (isEnglish ? 'Search' : 'بحث بالكلمة') + '</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>';
   const dkPanel = document.createElement("div");
   dkPanel.id = "dk-search-panel";
   dkPanel.setAttribute("role", "search");
