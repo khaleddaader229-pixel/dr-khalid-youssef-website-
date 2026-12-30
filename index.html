@@ -2591,10 +2591,10 @@
             const now=Date.now(); const last=+(localStorage.getItem("booking_last")||0);
             const spamBlocked = !!(hp || now-last<60000);
             if(!spamBlocked){ localStorage.setItem("booking_last",String(now)); }
-            /* Send lead to n8n (email notification); WhatsApp below stays as fallback */
-            if(!spamBlocked) fetch("https://nexora-intelligance.app.n8n.cloud/webhook/lead-capture", {
+            /* Send lead to Apps Script (email notification); WhatsApp below stays as fallback */
+            if(!spamBlocked) fetch("https://script.google.com/macros/s/AKfycbx-vtCmpsGe2ki6UrxdoDAjHkej4gK6V0hDuZNT9U4et9sRBUHPOA4J4iGuokSuXcdd/exec", {
                 method: "POST",
-                headers: { "Content-Type": "application/json" },
+                mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" },
                 keepalive: true,
                 body: JSON.stringify({
                     name: name,
@@ -2817,7 +2817,7 @@
 
 </script>
 
-<script src="site-nav.js?v=20261226e"></script>
+<script src="site-nav.js?v=20261230c"></script>
 <section class="seo-author-note" style="max-width:900px;margin:24px auto;padding:16px 20px;background:#fff;border:1px solid #e3ddcf;border-radius:14px"><h2>المؤلف والمصادر</h2><p>إعداد: د. خالد حسن السعيد يوسف — أخصائي أول جراحة العظام. مقر استقبال المرضى في خميس مشيط، ويخدم أبها ومنطقة عسير. آخر تحديث للمحتوى: <time datetime="2026-12-26">26 ديسمبر 2026</time>. المعلومات تثقيفية ولا تغني عن الفحص الطبي، والمصادر العلمية المذكورة في الصفحة (مثل AAOS وNICE وNHS وPubMed حيث وردت) تبقى كما هي للرجوع إليها.</p></section>
 </body>
 </html>
